@@ -1,113 +1,89 @@
-# Ashish Parihar — PolyThink-Style Bento Portfolio
+# Ashish Parihar — Portfolio
 
-> **High-Performance Developer Portfolio & Interactive Code Canvas** engineered with modern HTML5, CSS3, and Vanilla JavaScript. Inspired by the [PolyThink](https://www.polyth.ink/) aesthetic, featuring a pitch-black bento grid layout, interactive IDE code canvas, embedded Zsh terminal emulator, interactive logic execution mocks, reactive DOM state widgets, dual live UTC/IST clocks, and Web3Forms contact integration.
+> **Modern, Minimal & Professional Developer Portfolio** built with vanilla HTML5, CSS3, and JavaScript ES6+. Features a refined matte black and mint green design system, interactive developer shell, discrete logic simulation, reactive state widget, dual live UTC/IST clocks, and synchronized motion.
 
 **Live Deployment**: [https://ashishparihar2006.github.io/my-profile/](https://ashishparihar2006.github.io/my-profile/)  
 **GitHub Repository**: [https://github.com/ashishparihar2006/my-profile](https://github.com/ashishparihar2006/my-profile)  
 
 ---
 
-## ⚡ Design System & Visual Architecture (PolyThink Aesthetic)
+## 🎨 Design System & Visual Identity
 
-- **Canvas Background**: `#08090B` (Pitch Black)
-- **Surface Bento Cards**: `#0F1217` with subtle 1px border `rgba(255, 255, 255, 0.08)`
-- **Electric Cyan Primary Accent**: `#00F2FE` / `#38BDF8`
-- **Dynamic Accents**: Status Green (`#10B981`), Indigo Accent (`#6366F1`), Amber Warning (`#F59E0B`)
-- **Background Effects**: High-precision SVG dot-matrix grid with responsive cursor spotlight radial glow follower (`#spotlight-cursor`).
+- **Primary Background**: Matte Black (`#0B0D0C`)
+- **Secondary Background**: Dark Charcoal (`#121615`)
+- **Card Surface**: Surface Charcoal (`#171C1A`)
+- **Elevated Surface**: `#1D2421`
+- **Primary Accent**: Mint Green (`#8FFFD2`)
+- **Secondary Accent**: Soft Mint (`#65DDB4`)
+- **Primary Text**: Off-White (`#F2F5F3`)
+- **Secondary Text**: Muted Gray-Green (`#A0AAA5`)
+- **Borders**: Subtle Dark Gray-Green (`#27312D`)
 - **Typography**:
   - Display: *Space Grotesk*
   - Body / Interface: *Plus Jakarta Sans*
-  - Monospace / Terminal: *JetBrains Mono*
-- **Accessibility**: Full `:focus-visible` styling, touch-friendly interactive targets (min 44px), WCAG 2.2 AA contrast compliance, and full `prefers-reduced-motion` animation suppression.
+  - Monospace / Code: *JetBrains Mono*
+- **Accessibility & Motion**:
+  - Semantic HTML5 structure with skip link.
+  - WCAG AAA / AA contrast ratio compliance.
+  - Synchronized scroll-reveal animations via `IntersectionObserver`.
+  - Comprehensive `prefers-reduced-motion` support.
 
 ---
 
-## 🖥️ Hero Section & Interactive Code Canvas
+## 🖥️ Sections & Architecture
 
-The Hero section pairs a recruiter-focused profile overview with a PolyThink-style multi-tab interactive code canvas:
+### 1. Header & Live Status Bar
+- Dual live UTC & Indian Standard Time (IST) clocks.
+- Academic status badge: Newton School of Technology / ADYPU (B.Tech CS '28).
+- Sticky navigation with ScrollSpy and mobile slide drawer.
 
-1. **Tab 1: `[01] terminal_shell.zsh`**
-   - Full Zsh terminal emulator featuring safe text rendering (zero `eval()`, strict `textContent` DOM escaping).
-   - Supported commands: `help`, `skills`, `projects`, `fencing`, `contact`, `clear`, `matrix`, `sudo`.
-   - Arrow-key command history (`Up` / `Down`), `Tab` key autocomplete, dynamic auto-scrolling, quick-action chips, and synthesized Web Audio mechanical keyboard sounds.
-   - Global shortcut: Press `T` from anywhere on the page to focus the terminal.
+### 2. Hero Section
+- Academic identity, concise professional introduction, primary call-to-actions, and key metrics.
+- Interactive IDE Canvas:
+  - **Terminal Shell**: Interactive command shell with command history (`Up`/`Down`), `Tab` autocomplete, mechanical sound toggle, and executable command chips (`help`, `about`, `skills`, `projects`, `athletics`, `contact`, `clear`). Shortcut: press `T` anywhere to focus.
+  - **Logic Spec**: Runnable propositional logic tautology evaluator demo.
+  - **Athletics Spec**: Performance telemetry and competitive fencing overview.
 
-2. **Tab 2: `[02] fast_logic.py`**
-   - Syntax-highlighted Python algorithm preview with line numbers and a one-click clipboard copy button.
+### 3. About Section
+- Rigorous foundations at Newton School of Technology (Ajeenkya DY Patil University, Pune).
+- Parallels between competitive athletics and software engineering: stamina, composure, and edge-case anticipation.
 
-3. **Tab 3: `[03] athlete_spec.json`**
-   - Athletic telemetry and competitive fencing specifications (2-Time National Medalist & Khelo MP Bronze Medalist).
+### 4. Skills & Technologies
+- **Python & Discrete Math**: Propositional logic, truth table generation, data structures, and CLI tools with embedded runnable demo.
+- **Web Architecture**: Semantic HTML5, modern CSS3 layout systems, and vanilla JavaScript ES6+ with embedded reactive DOM state widget.
+- **Unix & Systems Automation**: Shell scripting (zsh/bash), Git workflow hygiene, POSIX core utilities, and Vim.
 
----
+### 5. Featured Projects (Extracted from GitHub @ashishparihar2006)
+- **minigit**: Rebuilt Git from scratch in pure Python with zero dependencies (SHA-1 content addressing, object store, trees, commits, branches, and staging area, fully compatible with native Git).
+- **Velocity Motors (VELOCITY-CARS)**: Automotive digital showroom and e-commerce platform with vehicle configuration, multi-page catalog, cart management, and booking flows.
+- **CSS Examples (css-examples)**: Forked and completed for an academic coursework assignment, exploring modern CSS specifications, responsive layout patterns, Grid, and Flexbox based on MDN documentation.
+- **System Logs & Automation (System-logs)**: Workstation telemetry, background task logging, and filesystem hygiene automation.
+- **Developer Portfolio Engine (my-profile)**: Modern portfolio website with embedded interactive shell, dual time-zone clocks, WCAG AAA contrast compliance, and zero runtime dependencies.
+- Interactive category filtering: `All`, `CLI & Automation`, `Web Systems`, and `Algorithms`.
+- Collapsible code spec drawers and quick "Inspect Shell" launchers.
 
-## 🧩 Bento Grid Architecture
+### 6. Athletic Accomplishments
+- **2-Time National Medalist** (National Fencing Championships).
+- **Khelo MP Bronze Medalist** (State Games).
+- Tactical metrics and transfer of competitive focus to software reliability.
 
-### 1. Technical Competencies Bento
-- **Python 3 & Discrete Logic**: Embedded syntax preview with interactive runtime evaluation simulator.
-- **Modern Web Architecture**: Live reactive state counter widget demonstrating zero-dependency DOM event handling.
-- **Unix & System Automation**: Interactive CLI test trigger showcasing shell automation workflows.
-
-### 2. Featured Projects Bento
-- **Terminal Math Solver**: Python CLI engine computing complex discrete mathematics and algorithmic graph problems. Includes interactive code preview drawer and live CLI simulator.
-- **Automated System Manager**: Unix shell utility automating directory organization, disk analysis, and backup workflows. Includes collapsible code drawer and interactive dry-run runner.
-- **Responsive Task Hub**: High-speed vanilla JavaScript state management dashboard with localStorage persistence.
-- **Interactive Filtering**: Filter projects by `"All"`, `"CLI & Automation"`, `"Web Systems"`, and `"Algorithms"`.
-
-### 3. High-Performance Athletic Spec
-- Dedicated national athlete spec dashboard highlighting tactical parallels between competitive fencing (foil/épée) and low-latency software engineering (<180ms tactical reflex speed).
-
----
-
-## 📂 Project Structure
-
-```
-PORTFOLIO/
-├── index.html            # Semantic HTML5 markup, canonical links, Open Graph tags, ARIA
-├── 404.html              # Custom PolyThink-styled 404 error page for GitHub Pages
-├── styles.css            # PolyThink bento tokens, dot-matrix grid, spotlight, responsive breakpoints
-├── script.js             # Standalone vanilla JS engine (clocks, IDE canvas, terminal, drawers, filters)
-├── css/
-│   └── style.css         # Mirrored stylesheet for path compatibility
-├── js/
-│   ├── main.js           # Supplementary scripts
-│   └── terminal.js       # Supplementary terminal logic
-├── .gitignore            # Ignored files (secrets.txt, *.log, .DS_Store)
-└── README.md             # Documentation and usage guide
-```
+### 7. Contact
+- Direct email (`ashishparihar138@gmail.com`) with one-click copy button.
+- Verified links to GitHub and LinkedIn.
+- Functional contact form with client-side validation and Web3Forms support.
 
 ---
 
-## 📬 Contact Form Configuration (Web3Forms)
+## 🚀 Running Locally
 
-The contact card connects to **Web3Forms** for serverless static form submissions on GitHub Pages:
-
-1. Obtain a free access key at [https://web3forms.com](https://web3forms.com) using your email address.
-2. In [`script.js`](script.js), update the access key:
-   ```javascript
-   const WEB3FORMS_ACCESS_KEY = 'YOUR_ACCESS_KEY_HERE';
-   ```
-3. Form submissions include client-side RFC email validation, visual loading states, and accessible status notifications.
-4. Also features a one-click copy button for instant clipboard copying of `ashishparihar138@gmail.com`.
-
----
-
-## 🚀 Local Development & Preview
+No dependencies or build steps required. Simply open `index.html` in any modern web browser or serve with:
 
 ```bash
-# Option 1: Python 3 built-in HTTP server
-python3 -m http.server 3000
+# Using Python 3
+python3 -m http.server 8000
 
-# Option 2: Open directly in default browser
-open index.html
+# Using Node.js npx serve
+npx serve .
 ```
 
----
-
-## 🏆 Profile Details
-
-- **Name**: Ashish Parihar
-- **Institution**: First-Year Computer Science Undergraduate, Newton School of Technology / ADYPU (Pune)
-- **Athletics**: 2-Time National Medalist & Khelo MP Bronze Medalist in Fencing
-- **Focus Areas**: Algorithmic Logic, Unix CLI Automation, High-Performance Web Architectures
-- **GitHub**: [https://github.com/ashishparihar2006](https://github.com/ashishparihar2006)
-- **Email**: ashishparihar138@gmail.com
+Then visit `http://localhost:8000`.

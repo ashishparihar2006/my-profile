@@ -1,345 +1,312 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="X-UA-Compatible" content="ie=edge">
   
   <!-- Primary Meta Tags -->
-  <title>Ashish Parihar | CS Undergraduate & Developer</title>
-  <meta name="title" content="Ashish Parihar | CS Undergraduate & Developer">
-  <meta name="description" content="Portfolio of Ashish Parihar - First-year CS Undergrad at Newton School of Tech / ADYPU, Software Developer, Unix Automation Enthusiast, and 2-Time National Fencing Medalist.">
-  <meta name="keywords" content="Ashish Parihar, Computer Science, Newton School of Technology, ADYPU, Software Developer, Python, JavaScript, Unix, Fencing Athlete, PolyThink Bento">
+  <title>Ashish Parihar | Computer Science Undergraduate & Developer</title>
+  <meta name="title" content="Ashish Parihar | Computer Science Undergraduate & Developer">
+  <meta name="description" content="Portfolio of Ashish Parihar — First-year Computer Science undergraduate at Newton School of Technology / ADYPU, software developer, and 2-Time National Fencing Medalist.">
+  <meta name="keywords" content="Ashish Parihar, Computer Science, Newton School of Technology, ADYPU, Software Developer, Python, JavaScript, Unix, Fencing Athlete">
   <meta name="author" content="Ashish Parihar">
-  <meta name="theme-color" content="#08090B">
+  <meta name="theme-color" content="#0B0D0C">
   <link rel="canonical" href="https://ashishparihar2006.github.io/my-profile/">
   
-  <!-- Open Graph / Facebook -->
+  <!-- Open Graph / Social -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ashishparihar2006.github.io/my-profile/">
-  <meta property="og:title" content="Ashish Parihar | CS Undergraduate & Developer">
-  <meta property="og:description" content="Engineering High-Performance Software & Algorithmic Logic. First-year CS Undergrad at Newton School of Tech / ADYPU & 2-Time National Fencing Medalist.">
+  <meta property="og:title" content="Ashish Parihar | Computer Science Undergraduate & Developer">
+  <meta property="og:description" content="Portfolio of Ashish Parihar — First-year CS undergraduate at Newton School of Technology / ADYPU, software developer, and 2-Time National Fencing Medalist.">
   <meta property="og:site_name" content="Ashish Parihar Portfolio">
   
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary">
   <meta name="twitter:url" content="https://ashishparihar2006.github.io/my-profile/">
-  <meta name="twitter:title" content="Ashish Parihar | CS Undergraduate & Developer">
-  <meta name="twitter:description" content="Engineering High-Performance Software & Algorithmic Logic. CS Undergrad at NST / ADYPU & 2-Time National Fencing Medalist.">
+  <meta name="twitter:title" content="Ashish Parihar | Computer Science Undergraduate & Developer">
+  <meta name="twitter:description" content="CS undergraduate at NST / ADYPU, software developer, and 2-Time National Fencing Medalist.">
 
-  <!-- Favicon: Terminal Prompt Motif (>_) -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%2308090B'/><text x='50%' y='58%' dominant-baseline='central' text-anchor='middle' font-family='monospace' font-size='52' font-weight='900' fill='%2300F2FE'>&gt;_</text></svg>">
+  <!-- Favicon: Terminal Prompt Motif (>_) with Mint Green -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230B0D0C'/><text x='50%' y='58%' dominant-baseline='central' text-anchor='middle' font-family='monospace' font-size='52' font-weight='900' fill='%238FFFD2'>&gt;_</text></svg>">
   
   <!-- Google Fonts: Space Grotesk, Plus Jakarta Sans, JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
   
-  <!-- Main Stylesheet (PolyThink-Style Bento Design System) -->
+  <!-- Main Stylesheet -->
   <link rel="stylesheet" href="./styles.css">
 </head>
-<body class="bg-base text-main antialiased selection:bg-cyan selection:text-black">
+<body>
   <!-- Accessibility Skip Link -->
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <!-- PolyThink Dot-Matrix Grid with Cursor Spotlight Follower -->
-  <div class="dot-matrix-bg" aria-hidden="true"></div>
-  <div id="spotlight-cursor" class="spotlight-cursor pointer-events-none" aria-hidden="true"></div>
-
-  <!-- Announcement & Dual Live Clocks Status Bar -->
-  <aside class="top-status-bar" aria-label="System and Availability Status">
-    <div class="container flex-between py-1 px-4 text-xs">
+  <!-- Top Status Bar: Availability & Live Clocks -->
+  <aside class="top-status-bar" aria-label="System status and availability">
+    <div class="container status-bar-inner">
       <div class="status-indicator">
-        <span class="status-dot pulse" aria-hidden="true"></span>
-        <span class="status-text font-mono"><strong class="text-emerald">ONLINE</strong> &bull; AVAILABLE FOR SUMMER INTERNSHIPS &amp; OPEN SOURCE</span>
+        <span class="status-dot" aria-hidden="true"></span>
+        <span class="status-text font-mono"><strong>AVAILABLE</strong> &bull; Summer Internships &amp; Research</span>
       </div>
-      <div class="status-meta hide-mobile font-mono">
+      <div class="status-clocks hide-mobile font-mono">
         <span id="utc-clock" title="Coordinated Universal Time">UTC --:--:--</span>
         <span class="divider" aria-hidden="true">|</span>
         <span id="ist-clock" title="Indian Standard Time">IST --:--:--</span>
         <span class="divider" aria-hidden="true">|</span>
-        <span class="text-cyan">NST / ADYPU '28</span>
+        <span class="status-pill">NST / ADYPU '28</span>
       </div>
     </div>
   </aside>
 
-  <!-- PolyThink-Style Sticky Navigation -->
-  <header id="site-header" class="site-header sticky top-0 z-50">
+  <!-- Sticky Main Header Navigation -->
+  <header id="site-header" class="site-header">
     <nav class="container nav-wrapper" aria-label="Main Navigation">
       <!-- Brand Monogram -->
-      <a href="#hero" class="nav-brand group" aria-label="Ashish Parihar Homepage">
-        <span class="brand-terminal-badge" aria-hidden="true">&gt;_</span>
-        <span class="brand-text">
-          <span class="brand-name">ASHISH<span class="text-cyan">.PARIHAR</span></span>
-          <span class="brand-sub">CS @ NST &bull; ATHLETE</span>
+      <a href="#hero" class="nav-brand" aria-label="Ashish Parihar Homepage">
+        <span class="brand-badge" aria-hidden="true">&gt;_</span>
+        <span class="brand-text-wrap">
+          <span class="brand-name">Ashish Parihar</span>
+          <span class="brand-sub">CS @ NST &bull; Athlete</span>
         </span>
       </a>
 
       <!-- Desktop Navigation Links -->
       <ul class="nav-links hide-mobile" role="list">
-        <li><a href="#about" class="nav-link"><span class="nav-num">01.</span> About</a></li>
-        <li><a href="#skills" class="nav-link"><span class="nav-num">02.</span> Bento Skills</a></li>
-        <li><a href="#projects" class="nav-link"><span class="nav-num">03.</span> Projects</a></li>
-        <li><a href="#athletics" class="nav-link"><span class="nav-num">04.</span> Athletics</a></li>
-        <li><a href="#contact" class="nav-link"><span class="nav-num">05.</span> Contact</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#athletics" class="nav-link">Athletics</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
       </ul>
 
-      <!-- Nav CTA & Actions -->
-      <div class="nav-actions flex items-center gap-3">
-        <!-- Quick Interactive Canvas Focus -->
-        <button id="nav-term-btn" class="btn-term-shortcut" title="Focus Interactive Canvas (Shortcut: T)" aria-label="Jump to interactive canvas">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+      <!-- Nav Actions -->
+      <div class="nav-actions">
+        <!-- Interactive Terminal Shortcut -->
+        <button id="nav-term-btn" class="btn-terminal-toggle" title="Focus Shell IDE (Shortcut: T)" aria-label="Open Interactive Shell">
+          <svg class="btn-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
           </svg>
-          <span class="hide-mobile">Shell IDE</span>
-          <kbd class="kbd-hint hide-mobile">T</kbd>
+          <span class="hide-mobile">Shell</span>
+          <kbd class="kbd-badge hide-mobile">T</kbd>
         </button>
 
         <a href="#contact" class="btn btn-sm btn-primary hide-mobile">
-          <span>Initiate Contact</span>
-          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+          <span>Contact Me</span>
+          <svg class="btn-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
           </svg>
         </a>
 
         <!-- Mobile Menu Toggle Button -->
-        <button id="mobile-menu-toggle" class="mobile-toggle show-mobile" aria-expanded="false" aria-controls="mobile-nav-menu" aria-label="Toggle navigation menu">
-          <span class="hamburger-bar" aria-hidden="true"></span>
-          <span class="hamburger-bar" aria-hidden="true"></span>
-          <span class="hamburger-bar" aria-hidden="true"></span>
+        <button id="mobile-menu-toggle" class="mobile-toggle" aria-expanded="false" aria-controls="mobile-nav-menu" aria-label="Toggle navigation menu">
+          <span class="hamburger-line" aria-hidden="true"></span>
+          <span class="hamburger-line" aria-hidden="true"></span>
+          <span class="hamburger-line" aria-hidden="true"></span>
         </button>
       </div>
     </nav>
 
     <!-- Mobile Drawer Menu -->
-    <div id="mobile-nav-menu" class="mobile-menu" role="dialog" aria-modal="true" aria-label="Mobile Navigation Menu" aria-hidden="true">
-      <div class="mobile-menu-inner">
-        <div class="mobile-menu-header">
-          <span class="font-mono text-cyan text-sm">&gt; NAVIGATION_MATRIX</span>
-          <button id="mobile-menu-close" class="mobile-close-btn" aria-label="Close navigation menu">
-            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
-            </svg>
-          </button>
-        </div>
-        <ul class="mobile-nav-links" role="list">
-          <li><a href="#about" class="mobile-link"><span class="text-cyan font-mono">01.</span> Profile &amp; Mindset</a></li>
-          <li><a href="#skills" class="mobile-link"><span class="text-cyan font-mono">02.</span> Bento Skills Matrix</a></li>
-          <li><a href="#projects" class="mobile-link"><span class="text-cyan font-mono">03.</span> Featured Bento Projects</a></li>
-          <li><a href="#athletics" class="mobile-link"><span class="text-cyan font-mono">04.</span> Athletic Distinctions</a></li>
-          <li><a href="#contact" class="mobile-link"><span class="text-cyan font-mono">05.</span> Transmission / Contact</a></li>
-        </ul>
-        <div class="mobile-menu-footer">
-          <a href="#contact" class="btn btn-primary w-full text-center">Get in Touch</a>
-          <p class="text-xs text-muted text-center mt-3 font-mono">Ashish Parihar &bull; CS Undergrad @ NST / ADYPU</p>
-        </div>
+    <div id="mobile-nav-menu" class="mobile-menu-drawer" role="dialog" aria-modal="true" aria-label="Navigation Menu" aria-hidden="true">
+      <div class="mobile-drawer-header">
+        <span class="font-mono text-accent" style="font-size: 0.8125rem;">Menu</span>
+        <button id="mobile-menu-close" class="mobile-close-btn" aria-label="Close navigation menu">
+          <svg style="width: 18px; height: 18px;" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <ul class="mobile-nav-list" role="list">
+        <li><a href="#about" class="mobile-nav-link mobile-link">About</a></li>
+        <li><a href="#skills" class="mobile-nav-link mobile-link">Skills</a></li>
+        <li><a href="#projects" class="mobile-nav-link mobile-link">Projects</a></li>
+        <li><a href="#athletics" class="mobile-nav-link mobile-link">Athletics</a></li>
+        <li><a href="#contact" class="mobile-nav-link mobile-link">Contact</a></li>
+      </ul>
+      <div style="margin-top: auto; padding-top: 1.5rem; border-top: 1px solid var(--border-subtle);">
+        <a href="#contact" class="btn btn-primary mobile-link" style="width: 100%;">Get in Touch</a>
       </div>
     </div>
   </header>
 
-  <main id="main-content" class="relative z-10" tabindex="-1">
+  <!-- Main Content Surface -->
+  <main id="main-content" tabindex="-1">
+    
     <!-- ========================================================
-         PHASE 2 — HERO SECTION & INTERACTIVE LIVE CODE CANVAS
+         HERO SECTION: Introduction & Interactive IDE Frame
          ======================================================== -->
-    <section id="hero" class="hero-section" aria-label="Introduction & Interactive Code Canvas">
+    <section id="hero" class="hero-section" aria-label="Introduction">
       <div class="container hero-grid">
         
-        <!-- Left Hero Column: Bold Hierarchy & Action CTAs -->
-        <div class="hero-content">
-          <div class="hero-badge-wrap">
-            <span class="poly-badge font-mono">
-              <span class="pulse-emerald" aria-hidden="true"></span>
-              NEWTON SCHOOL OF TECH &bull; ADYPU CS '28
-            </span>
+        <!-- Left Column: Identity & Primary CTAs -->
+        <div class="hero-identity reveal-on-scroll">
+          <div class="hero-status-tag">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Newton School of Technology &bull; ADYPU CS '28</span>
           </div>
 
           <h1 class="hero-title">
-            Engineering High-Performance
-            <span class="gradient-text">Software &amp; Algorithmic Logic.</span>
+            Developing Software with <span class="highlight">Precision</span> &amp; Rigor.
           </h1>
 
-          <p class="hero-subtitle">
-            First-year Computer Science undergraduate at Newton School of Technology / Ajeenkya DY Patil University, Unix terminal automation enthusiast, and 2-Time National Fencing Medalist. Channelling tactical anticipation, mathematical rigor, and split-second precision into high-speed digital systems.
+          <p class="hero-lead">
+            First-year Computer Science undergraduate at Newton School of Technology / ADYPU, software developer, and 2-Time National Fencing Medalist. Focused on algorithms, discrete logic, systems automation, and clean web architecture.
           </p>
 
-          <!-- PolyThink Action CTAs -->
+          <!-- Primary Actions -->
           <div class="hero-actions">
-            <a href="#projects" class="btn btn-primary btn-glow">
-              <span>Explore Bento Projects</span>
-              <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <svg class="btn-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
               </svg>
             </a>
-            <button id="hero-shell-trigger" class="btn btn-outline">
-              <span class="text-cyan">&gt;_</span>
-              <span>Launch Interactive Shell</span>
+            <button id="hero-shell-trigger" class="btn btn-secondary">
+              <span class="text-accent font-mono">&gt;_</span>
+              <span>Launch Shell</span>
             </button>
+            <a href="https://github.com/ashishparihar2006" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" aria-label="GitHub Profile (opens in new tab)">
+              <svg class="btn-icon" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
           </div>
 
-          <!-- Hero Metrics Bar -->
-          <div class="hero-stats-row">
-            <div class="hero-stat-card">
-              <span class="stat-number text-cyan">2x</span>
-              <span class="stat-label">National Fencing Medalist</span>
+          <!-- Quick Metrics Bar -->
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <span class="metric-value accent">2x</span>
+              <span class="metric-label">National Fencing Medalist</span>
             </div>
-            <div class="hero-stat-card">
-              <span class="stat-number text-emerald">&lt;180ms</span>
-              <span class="stat-label">Tactical Reflex Cadence</span>
+            <div class="metric-item">
+              <span class="metric-value">&lt; 180ms</span>
+              <span class="metric-label">Tactical Reaction Cadence</span>
             </div>
-            <div class="hero-stat-card">
-              <span class="stat-number text-indigo">100%</span>
-              <span class="stat-label">Zero-Dependency Vanilla Web</span>
+            <div class="metric-item">
+              <span class="metric-value accent">CS '28</span>
+              <span class="metric-label">Newton School of Technology</span>
             </div>
           </div>
         </div>
 
-        <!-- Right Hero Column: Interactive Code Canvas / IDE Frame -->
-        <div class="hero-canvas-wrapper">
-          <div class="ide-canvas-frame" id="interactive-ide" role="region" aria-label="Interactive Developer IDE Canvas">
-            <!-- IDE Header & Tab Triggers -->
+        <!-- Right Column: Interactive Code & Terminal IDE -->
+        <div class="hero-terminal-col reveal-on-scroll delay-1">
+          <div class="ide-wrapper" id="interactive-ide" role="region" aria-label="Interactive Developer Shell and Code Canvas">
+            
+            <!-- Window Bar & View Switcher -->
             <div class="ide-header">
-              <div class="ide-traffic-lights" aria-hidden="true">
-                <span class="window-dot dot-red"></span>
-                <span class="window-dot dot-yellow"></span>
-                <span class="window-dot dot-green"></span>
+              <div class="ide-window-controls" aria-hidden="true">
+                <span class="window-dot red"></span>
+                <span class="window-dot yellow"></span>
+                <span class="window-dot green"></span>
               </div>
-              
-              <!-- Live Tab Triggers -->
-              <div class="ide-tabs" role="tablist" aria-label="Interactive Code Canvas Views">
+
+              <!-- View Switcher Tabs -->
+              <div class="ide-tabs" role="tablist" aria-label="IDE View Selector">
                 <button class="ide-tab active" role="tab" id="tab-btn-terminal" aria-selected="true" aria-controls="tab-panel-terminal" data-tab="terminal">
-                  <svg class="w-3.5 h-3.5 text-cyan mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
-                  <span>[01] Terminal Shell</span>
+                  <svg style="width: 13px; height: 13px;" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                  </svg>
+                  <span>Terminal</span>
                 </button>
                 <button class="ide-tab" role="tab" id="tab-btn-logic" aria-selected="false" aria-controls="tab-panel-logic" data-tab="logic">
-                  <span class="text-emerald font-mono mr-1">py</span>
-                  <span>[02] Fast Logic</span>
+                  <span style="font-size: 0.6875rem;">py</span>
+                  <span>Logic Spec</span>
                 </button>
                 <button class="ide-tab" role="tab" id="tab-btn-athletics" aria-selected="false" aria-controls="tab-panel-athletics" data-tab="athletics">
-                  <span class="text-indigo font-mono mr-1">&#x2694;</span>
-                  <span>[03] Athletics Spec</span>
+                  <span style="font-size: 0.6875rem;">&#x2694;</span>
+                  <span>Athletics</span>
                 </button>
               </div>
 
-              <!-- Audio / Quick Controls -->
+              <!-- IDE Utility Controls -->
               <div class="ide-controls">
-                <button id="term-audio-toggle" class="term-ctrl-btn" title="Toggle Terminal Audio (Off by default)" aria-label="Toggle terminal audio feedback">
-                  <span id="audio-icon">🔇</span>
+                <button id="term-audio-toggle" class="ide-tool-btn" title="Toggle mechanical audio" aria-label="Toggle terminal audio feedback">
+                  <span id="audio-icon" style="font-size: 0.75rem;">🔇</span>
                 </button>
-                <button id="term-reset-btn" class="term-ctrl-btn" title="Reset Shell Buffer" aria-label="Reset terminal output">
-                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <button id="term-reset-btn" class="ide-tool-btn" title="Clear terminal output" aria-label="Reset terminal output">
+                  <svg style="width: 13px; height: 13px;" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path>
                   </svg>
                 </button>
               </div>
             </div>
 
-            <!-- Tab 1: Terminal Shell Body -->
+            <!-- Tab 1: Interactive Terminal -->
             <div id="tab-panel-terminal" class="ide-tab-panel active" role="tabpanel" aria-labelledby="tab-btn-terminal">
               <div class="terminal-body" id="terminal-body" tabindex="0" aria-live="polite">
                 <div class="terminal-welcome" id="terminal-welcome">
-                  <p class="text-cyan font-mono font-bold text-xs mb-1">&gt; ASHISH PARIHAR // POLYTHINK INTERACTIVE SHELL v3.0</p>
-                  <p class="text-xs text-secondary mb-2 font-mono">Zsh virtual session. Type a command or click any chip below to evaluate my profile.</p>
-                  <div class="term-help-reminder font-mono text-xs">
-                    Commands: <span class="cmd-highlight">help</span>, <span class="cmd-highlight">skills</span>, <span class="cmd-highlight">projects</span>, <span class="cmd-highlight">fencing</span>, <span class="cmd-highlight">contact</span>, <span class="cmd-highlight">matrix</span>, <span class="cmd-highlight">clear</span>
+                  <div class="terminal-welcome-title">Ashish Parihar &bull; Developer Shell</div>
+                  <div>Interactive environment. Type a command or select a quick action below.</div>
+                  <div class="text-muted" style="margin-top: 0.25rem;">
+                    Commands: <span class="cmd-highlight">help</span>, <span class="cmd-highlight">about</span>, <span class="cmd-highlight">skills</span>, <span class="cmd-highlight">projects</span>, <span class="cmd-highlight">athletics</span>, <span class="cmd-highlight">contact</span>, <span class="cmd-highlight">clear</span>
                   </div>
                 </div>
 
-                <!-- Dynamic Output Container -->
+                <!-- Live Dynamic Output History -->
                 <div id="terminal-history"></div>
 
-                <!-- Active Command Input Prompt -->
+                <!-- Input Line -->
                 <div class="terminal-prompt-line">
-                  <span class="prompt-user text-cyan font-bold font-mono">ashish@polythink</span><span class="prompt-colon text-muted">:</span><span class="prompt-path text-indigo font-mono">~</span><span class="prompt-symbol font-bold font-mono text-cyan">$</span>
+                  <span class="prompt-prefix">ashish@portfolio:~$</span>
                   <input type="text" id="terminal-input" class="terminal-input" spellcheck="false" autocomplete="off" autocapitalize="off" aria-label="Interactive terminal command input" placeholder="type 'help'...">
                 </div>
               </div>
 
-              <!-- Executable Quick Command Chips -->
-              <div class="terminal-quick-chips" aria-label="Terminal Quick Run Chips">
-                <span class="chip-label text-muted text-xs font-mono">Run:</span>
+              <!-- Quick Command Chips Bar -->
+              <div class="cmd-chips-bar" aria-label="Terminal Quick Run Actions">
+                <span class="cmd-chips-label">Run:</span>
                 <button class="cmd-chip" data-cmd="help">help</button>
+                <button class="cmd-chip" data-cmd="about">about</button>
                 <button class="cmd-chip" data-cmd="skills">skills</button>
                 <button class="cmd-chip" data-cmd="projects">projects</button>
-                <button class="cmd-chip" data-cmd="fencing">fencing</button>
-                <button class="cmd-chip" data-cmd="about">about</button>
+                <button class="cmd-chip" data-cmd="athletics">athletics</button>
                 <button class="cmd-chip" data-cmd="contact">contact</button>
-                <button class="cmd-chip chip-clear" data-cmd="clear">clear</button>
               </div>
             </div>
 
-            <!-- Tab 2: Fast Logic Code Preview Box -->
+            <!-- Tab 2: Logic Spec Runner -->
             <div id="tab-panel-logic" class="ide-tab-panel" role="tabpanel" aria-labelledby="tab-btn-logic">
-              <div class="code-preview-pane">
-                <div class="pane-meta flex-between">
-                  <span class="font-mono text-xs text-cyan flex items-center gap-2">
-                    <span class="dot-status bg-emerald"></span> demo_solver.py [DISCRETE PROPOSITIONS]
-                  </span>
-                  <button class="btn-copy-code" data-code-target="snippet-hero-logic" aria-label="Copy Python demonstration snippet">
-                    <span class="copy-text">Copy Code</span>
-                  </button>
-                </div>
-                <div class="code-with-lines font-mono text-xs">
-                  <div class="code-gutter" aria-hidden="true">
-                    <span>01</span><span>02</span><span>03</span><span>04</span><span>05</span><span>06</span><span>07</span><span>08</span><span>09</span><span>10</span>
+              <div class="ide-code-panel">
+                <div class="code-snippet-box">
+                  <div class="code-snippet-header">
+                    <span>tautology_eval.py</span>
+                    <button class="btn-mini-action" id="btn-hero-run-eval">Run Logic</button>
                   </div>
-                  <pre class="code-content"><code id="snippet-hero-logic"><span class="text-indigo">def</span> <span class="text-cyan">evaluate_discrete_tautology</span>(variables: list, expression: str) -&gt; bool:
-    <span class="text-muted"># High-speed deterministic evaluation over 2^n truth states</span>
-    n = len(variables)
-    <span class="text-indigo">for</span> state <span class="text-indigo">in</span> range(1 &lt;&lt; n):
-        env = {var: bool((state &gt;&gt; i) &amp; 1) <span class="text-indigo">for</span> i, var <span class="text-indigo">in</span> enumerate(variables)}
-        <span class="text-indigo">if</span> <span class="text-indigo">not</span> evaluate_ast(expression, env):
-            <span class="text-indigo">return</span> False
-    <span class="text-indigo">return</span> True  <span class="text-emerald"># Validated Tautology</span></code></pre>
+                  <pre class="code-snippet-pre"><code id="snippet-hero-logic"><span style="color: #65DDB4;">def</span> evaluate_tautology(variables: list, expr: str) -&gt; bool:
+    <span style="color: var(--text-muted);"># Verify Boolean expression over 2^n truth states</span>
+    states = [dict(zip(variables, v)) <span style="color: #65DDB4;">for</span> v <span style="color: #65DDB4;">in</span> product([True, False], repeat=len(variables))]
+    <span style="color: #65DDB4;">return</span> all(eval_expr(expr, s) <span style="color: #65DDB4;">for</span> s <span style="color: #65DDB4;">in</span> states)</code></pre>
                 </div>
-                <div class="pane-footer flex-between">
-                  <span class="text-xs font-mono text-muted">Complexity: O(2^n) optimal bitwise enumeration</span>
-                  <button class="btn-mini-run" id="btn-hero-run-eval">
-                    <svg class="w-3 h-3 inline mr-1 text-emerald" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
-                    <span>Simulate Evaluation</span>
-                  </button>
-                </div>
-                <div id="hero-eval-output" class="mini-eval-output hidden font-mono text-xs"></div>
+                <div id="hero-eval-output" class="mini-output-pane hidden"></div>
               </div>
             </div>
 
-            <!-- Tab 3: Athletics Spec Dashboard -->
+            <!-- Tab 3: Athletics Spec Panel -->
             <div id="tab-panel-athletics" class="ide-tab-panel" role="tabpanel" aria-labelledby="tab-btn-athletics">
-              <div class="athletics-spec-pane">
-                <div class="spec-header flex-between mb-4">
-                  <div>
-                    <span class="font-mono text-xs text-indigo">&gt; TACTICAL_TELEMETRY</span>
-                    <h3 class="text-base font-bold text-white mt-1">Competitive Fencing Profile</h3>
+              <div class="ide-code-panel">
+                <div class="telemetry-stack">
+                  <div class="telemetry-row">
+                    <span class="telemetry-label">DISCIPLINE</span>
+                    <span class="telemetry-value">Competitive Fencing</span>
                   </div>
-                  <span class="badge-fencing font-mono text-xs text-emerald border border-emerald-500/30 px-2 py-0.5 rounded">
-                    NATIONAL ATHLETE
-                  </span>
-                </div>
-
-                <div class="spec-metrics-grid">
-                  <div class="spec-box">
-                    <span class="spec-label font-mono text-muted text-xs">RECOGNITION</span>
-                    <span class="spec-value text-cyan font-bold">2x National Medalist</span>
-                    <span class="spec-sub text-xs text-secondary">National Fencing Circuit</span>
+                  <div class="telemetry-row">
+                    <span class="telemetry-label">NATIONAL ACCOMPLISHMENTS</span>
+                    <span class="telemetry-value accent">2x National Medalist</span>
                   </div>
-                  <div class="spec-box">
-                    <span class="spec-label font-mono text-muted text-xs">STATE GAMES</span>
-                    <span class="spec-value text-emerald font-bold">Khelo MP Bronze</span>
-                    <span class="spec-sub text-xs text-secondary">State Championship Podium</span>
+                  <div class="telemetry-row">
+                    <span class="telemetry-label">STATE GAMES</span>
+                    <span class="telemetry-value">Khelo MP Bronze Medalist</span>
                   </div>
-                  <div class="spec-box">
-                    <span class="spec-label font-mono text-muted text-xs">REACTION TIME</span>
-                    <span class="spec-value text-indigo font-bold">&lt; 180 ms</span>
-                    <span class="spec-sub text-xs text-secondary">Tactical Riposte Reflex</span>
-                  </div>
-                  <div class="spec-box">
-                    <span class="spec-label font-mono text-muted text-xs">WEAPONRY FOCUS</span>
-                    <span class="spec-value text-white font-bold">Epee / Foil</span>
-                    <span class="spec-sub text-xs text-secondary">Full Body Target Agility</span>
+                  <div class="telemetry-row">
+                    <span class="telemetry-label">REACTION CADENCE</span>
+                    <span class="telemetry-value accent">&lt; 180 ms</span>
                   </div>
                 </div>
-
-                <div class="spec-quote mt-4 font-mono text-xs text-secondary p-3 rounded">
-                  "Fencing is high-speed physical chess. Reading an adversary's cadence mirrors anticipating concurrency race conditions and edge-case exceptions in systems architecture."
+                <div class="athletics-quote" style="margin-top: 0.75rem;">
+                  "Speed without precision is meaningless. Anticipating an opponent's move mirrors anticipating concurrency edge cases in software architecture."
                 </div>
               </div>
             </div>
@@ -351,242 +318,219 @@
     </section>
 
     <!-- ========================================================
-         PHASE 3 — BENTO GRID SHOWCASE (SKILLS & PROJECTS)
+         ABOUT SECTION: Background, Education & Mindset
          ======================================================== -->
-
-    <!-- Section 1: About & Interdisciplinary Mindset -->
-    <section id="about" class="section-padding" aria-label="Identity and Philosophy">
+    <section id="about" class="section-padding bg-secondary" aria-label="About Me">
       <div class="container">
         
-        <div class="section-header">
-          <div class="section-tag font-mono">&gt; 01. IDENTITY &amp; CORE MINDSET</div>
-          <h2 class="section-title">Where Code Meets Competitive Tenacity</h2>
+        <div class="section-header reveal-on-scroll">
+          <h2 class="section-title">About Me</h2>
           <p class="section-desc">
-            Bridging analytical computer science at Newton School of Tech / ADYPU with national athletic discipline.
+            Building solid software foundations at Newton School of Technology, informed by competitive discipline and analytical curiosity.
           </p>
         </div>
 
-        <div class="bento-about-grid">
-          <!-- Main Narrative Bento Card -->
-          <article class="bento-card bento-span-2">
-            <div class="bento-inner">
-              <div class="card-badge font-mono text-xs text-cyan mb-2">
-                <span class="code-bracket">&lt;</span>ACADEMIC &bull; CS '28<span class="code-bracket">/&gt;</span>
-              </div>
-              <h3 class="text-xl font-bold text-white mb-3">
-                Rigorous Foundations &bull; Newton School of Technology / ADYPU
-              </h3>
-              <p class="text-secondary leading-relaxed mb-4">
-                As a first-year Computer Science undergraduate at Newton School of Technology (ADYPU, Pune), my engineering obsession revolves around clean, deterministic logic: how algorithmic models, discrete math proofs, and low-level Unix tooling can automate away human friction.
+        <div class="about-grid">
+          
+          <!-- Narrative Card -->
+          <article class="card reveal-on-scroll">
+            <h3 class="card-title">Computer Science Foundations &bull; NST / ADYPU</h3>
+            <div class="about-body">
+              <p>
+                As a first-year Computer Science undergraduate at Newton School of Technology (Ajeenkya DY Patil University, Pune), my work centers on core computational foundations: algorithm design, discrete mathematics, and systems automation. I focus on understanding how software works under the hood and writing code that is clean, deterministic, and maintainable.
               </p>
-              <p class="text-secondary leading-relaxed mb-4">
-                Simultaneously, competing as a <strong class="text-white">2-Time National Medalist</strong> and <strong class="text-white">Khelo MP Bronze Medalist in Fencing</strong> has deeply sculpted my cognitive wiring. Fencing demands razor-sharp anticipation, split-second composure under pressure, and relentless iteration in repetitive drills.
+              <p>
+                Parallel to software engineering, I compete nationally in fencing as a <strong>2-Time National Medalist</strong> and <strong>Khelo MP Bronze Medalist</strong>. Fencing demands sharp anticipation, split-second composure under pressure, and relentless iteration.
               </p>
-              <p class="text-secondary leading-relaxed">
-                I translate that exact mindset into software engineering: clean Git commits, strict edge-case handling, zero-bloat vanilla architectures, and high-performance execution.
+              <p>
+                I carry that same mindset into engineering: clean Git commits, thorough edge-case handling, zero-bloat vanilla architectures, and high-performance execution.
               </p>
+            </div>
 
-              <div class="mt-6 pt-5 border-t border-subtle flex flex-wrap gap-4 items-center justify-between text-xs font-mono">
-                <span class="text-cyan flex items-center gap-1.5">
-                  <span class="bullet-dot" aria-hidden="true"></span> Newton School of Tech '28
-                </span>
-                <span class="text-emerald flex items-center gap-1.5">
-                  <span class="bullet-dot bg-emerald" aria-hidden="true"></span> Discrete Logic Enthusiast
-                </span>
-                <span class="text-indigo flex items-center gap-1.5">
-                  <span class="bullet-dot bg-indigo" aria-hidden="true"></span> National Fencing Medalist
-                </span>
-              </div>
+            <div class="about-tags-row">
+              <span class="tag-badge accent">Newton School of Technology '28</span>
+              <span class="tag-badge">Discrete Logic &amp; Math</span>
+              <span class="tag-badge accent">2-Time National Medalist</span>
+              <span class="tag-badge">Unix Workflows</span>
             </div>
           </article>
 
           <!-- Side Highlights Stack -->
-          <div class="bento-side-column">
-            <div class="bento-card">
-              <div class="bento-inner">
-                <div class="icon-circle text-cyan mb-3">
-                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
-                </div>
-                <h4 class="font-bold text-white mb-1">Terminal First Mentality</h4>
-                <p class="text-xs text-secondary leading-relaxed">
-                  Believer in CLI speed, composable pipelines, automated zsh workflows, and Git hygiene.
-                </p>
+          <div class="about-side-stack">
+            <div class="feature-mini-card reveal-on-scroll delay-1">
+              <div class="feature-icon-wrapper" aria-hidden="true">
+                <svg style="width: 20px; height: 20px;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+                </svg>
               </div>
+              <h4 class="feature-title">Systems &amp; Automation</h4>
+              <p class="feature-desc">
+                Committed to command-line efficiency, composable pipelines, automated shell workflows, and clean version control.
+              </p>
             </div>
 
-            <div class="bento-card">
-              <div class="bento-inner">
-                <div class="icon-circle text-emerald mb-3">
-                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
-                </div>
-                <h4 class="font-bold text-white mb-1">Athletic Endurance</h4>
-                <p class="text-xs text-secondary leading-relaxed">
-                  Thousands of hours on the strip translate to unshakeable stamina during marathon coding sessions.
-                </p>
+            <div class="feature-mini-card reveal-on-scroll delay-2">
+              <div class="feature-icon-wrapper" aria-hidden="true">
+                <svg style="width: 20px; height: 20px;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                </svg>
               </div>
+              <h4 class="feature-title">Competitive Discipline</h4>
+              <p class="feature-desc">
+                High-level athletics built the stamina, focus, and analytical composure needed for long, demanding problem-solving sessions.
+              </p>
             </div>
           </div>
+
         </div>
 
       </div>
     </section>
 
-    <!-- Section 2: Technical Skills Bento Grid -->
-    <section id="skills" class="section-padding bg-surface-alt" aria-label="Technical Skills Bento Grid">
+    <!-- ========================================================
+         SKILLS SECTION: Technical Competencies
+         ======================================================== -->
+    <section id="skills" class="section-padding" aria-label="Skills & Technologies">
       <div class="container">
         
-        <div class="section-header">
-          <div class="section-tag font-mono">&gt; 02. TECHNICAL ARSENAL</div>
-          <h2 class="section-title">Technical Skills Bento Grid</h2>
+        <div class="section-header reveal-on-scroll">
+          <h2 class="section-title">Skills &amp; Technologies</h2>
           <p class="section-desc">
-            Asymmetric, modular technical competencies engineered for deterministic logic and speed.
+            Core programming languages, systems, and engineering competencies focused on algorithmic clarity and performance.
           </p>
         </div>
 
-        <div class="bento-skills-grid">
+        <div class="skills-grid">
           
-          <!-- Card 1 (Large / Span 2): Python 3 & Discrete Logic -->
-          <div class="bento-card bento-span-2 skill-bento-card" data-category="python">
-            <div class="bento-inner">
-              <div class="bento-card-top flex-between mb-3">
-                <div class="flex items-center gap-3">
-                  <div class="skill-icon-badge text-cyan">
-                    <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                      <path d="M12 2c-4.4 0-4.5 1.9-4.5 1.9l.01 2h4.6v.6H5.4S2 6.1 2 10.5s3 4.3 3 4.3h1.8v-2.5s-.1-3 3-3h5.1s2.9-.1 2.9-2.9-.1-4.4-4.4-4.4H12zm-1.8 1.4a.9.9 0 1 1 0 1.8.9.9 0 0 1 0-1.8zM12 22c4.4 0 4.5-1.9 4.5-1.9l-.01-2h-4.6v-.6h6.7s3.4.4 3.4-4-3-4.3-3-4.3h-1.8v2.5s.1 3-3 3H9.1s-2.9.1-2.9 2.9.1 4.4 4.4 4.4H12zm1.8-1.4a.9.9 0 1 1 0-1.8.9.9 0 0 1 0 1.8z"/>
-                    </svg>
-                  </div>
-                  <div>
-                    <span class="skill-tier font-mono text-cyan text-xs">CORE LANGUAGE &bull; LOGIC</span>
-                    <h3 class="skill-name text-lg font-bold text-white">Python 3 &amp; Discrete Math</h3>
-                  </div>
+          <!-- Skill Card 1: Python & Discrete Mathematics -->
+          <div class="skill-card reveal-on-scroll">
+            <div>
+              <div class="skill-header">
+                <div class="skill-icon" aria-hidden="true">
+                  <svg style="width: 22px; height: 22px;" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M12 2c-4.4 0-4.5 1.9-4.5 1.9l.01 2h4.6v.6H5.4S2 6.1 2 10.5s3 4.3 3 4.3h1.8v-2.5s-.1-3 3-3h5.1s2.9-.1 2.9-2.9-.1-4.4-4.4-4.4H12zm-1.8 1.4a.9.9 0 1 1 0 1.8.9.9 0 0 1 0-1.8zM12 22c4.4 0 4.5-1.9 4.5-1.9l-.01-2h-4.6v-.6h6.7s3.4.4 3.4-4-3-4.3-3-4.3h-1.8v2.5s.1 3-3 3H9.1s-2.9.1-2.9 2.9.1 4.4 4.4 4.4H12zm1.8-1.4a.9.9 0 1 1 0-1.8.9.9 0 0 1 0 1.8z"/>
+                  </svg>
                 </div>
-                <span class="badge-pill font-mono text-xs text-emerald">Runtime Ready</span>
+                <div>
+                  <h3 class="skill-name">Python &amp; Discrete Math</h3>
+                  <span class="text-muted" style="font-size: 0.75rem; font-family: var(--font-mono);">Logic &bull; Computing</span>
+                </div>
               </div>
 
-              <p class="skill-description text-secondary text-sm mb-4">
-                Leveraged for algorithmic computation, discrete mathematical modeling, CLI tool architecture, and backend logic. Focused on time/space efficiency, recursive algorithms, and clean object-oriented architecture.
+              <p class="skill-summary">
+                Applied in mathematical modeling, algorithmic computation, propositional logic solvers, and CLI tools with a focus on clean object-oriented architecture.
               </p>
 
-              <div class="skill-tags mb-4">
-                <span class="tag">Discrete Logic</span>
-                <span class="tag">Propositional Trees</span>
-                <span class="tag">CLI Tooling</span>
-                <span class="tag">OOP Architecture</span>
-                <span class="tag">Data Structures</span>
-                <span class="tag">PEP 8 Standards</span>
+              <div class="skill-pill-list">
+                <span class="skill-pill">Python 3</span>
+                <span class="skill-pill">Discrete Mathematics</span>
+                <span class="skill-pill">Truth Tables</span>
+                <span class="skill-pill">Data Structures</span>
+                <span class="skill-pill">OOP</span>
+              </div>
+            </div>
+
+            <!-- Embedded Interactive Logic Demo -->
+            <div class="code-snippet-box">
+              <div class="code-snippet-header">
+                <span>truth_engine.py</span>
+                <div style="display: flex; gap: 0.375rem;">
+                  <button class="btn-copy-code btn-mini-action" data-code-target="snippet-bento-py" aria-label="Copy code">
+                    <span class="copy-text">Copy</span>
+                  </button>
+                  <button class="btn-mock-run btn-mini-action" id="btn-run-python-mock" aria-label="Run logic snippet">
+                    <span>Run</span>
+                  </button>
+                </div>
+              </div>
+              <pre class="code-snippet-pre"><code id="snippet-bento-py"><span style="color: #65DDB4;">def</span> evaluate_implication(p: bool, q: bool) -&gt; bool:
+    <span style="color: var(--text-muted);"># P -&gt; Q is logically equivalent to (not P or Q)</span>
+    <span style="color: #65DDB4;">return</span> (<span style="color: #65DDB4;">not</span> p) <span style="color: #65DDB4;">or</span> q</code></pre>
+              <div id="python-mock-output" class="mini-output-pane hidden"></div>
+            </div>
+          </div>
+
+          <!-- Skill Card 2: Web Architecture -->
+          <div class="skill-card reveal-on-scroll delay-1">
+            <div>
+              <div class="skill-header">
+                <div class="skill-icon" aria-hidden="true">
+                  <svg style="width: 22px; height: 22px;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="skill-name">Web Architecture</h3>
+                  <span class="text-muted" style="font-size: 0.75rem; font-family: var(--font-mono);">Modern Frontend</span>
+                </div>
               </div>
 
-              <!-- Embedded Interactive Mock Runtime Trigger -->
-              <div class="code-snippet-box">
-                <div class="code-head font-mono text-xs flex-between">
-                  <span>truth_engine.py <span class="badge-demo">[DEMO]</span></span>
-                  <div class="flex items-center gap-2">
-                    <button class="btn-copy-code" data-code-target="snippet-bento-py" aria-label="Copy Python demonstration snippet">
-                      <span class="copy-text">Copy</span>
-                    </button>
-                    <button class="btn-mock-run" id="btn-run-python-mock" aria-label="Execute Python demo snippet">
-                      <svg class="w-3 h-3 inline mr-1 text-emerald" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
-                      <span>Run Logic</span>
-                    </button>
-                  </div>
-                </div>
-                <pre class="font-mono text-xs"><code id="snippet-bento-py"><span class="text-indigo">def</span> <span class="text-cyan">evaluate_implication</span>(p: bool, q: bool) -&gt; bool:
-    <span class="text-muted"># Proposition logic: P -&gt; Q is logically equivalent to (not P or Q)</span>
-    <span class="text-indigo">return</span> (<span class="text-indigo">not</span> p) <span class="text-indigo">or</span> q
+              <p class="skill-summary">
+                Semantic HTML5, modern CSS3 layout systems, and vanilla JavaScript ES6+ without unnecessary framework overhead for fast, accessible experiences.
+              </p>
 
-<span class="text-muted"># Evaluating proposition table for truth verification</span>
-results = [evaluate_implication(p, q) <span class="text-indigo">for</span> p <span class="text-indigo">in</span> [True, False] <span class="text-indigo">for</span> q <span class="text-indigo">in</span> [True, False]]</code></pre>
-                <div id="python-mock-output" class="mock-output-pane hidden font-mono text-xs"></div>
+              <div class="skill-pill-list">
+                <span class="skill-pill">Semantic HTML5</span>
+                <span class="skill-pill">CSS3 &amp; Flexbox/Grid</span>
+                <span class="skill-pill">JavaScript ES6+</span>
+                <span class="skill-pill">DOM APIs</span>
+                <span class="skill-pill">Performance</span>
+              </div>
+            </div>
+
+            <!-- Interactive DOM Counter Demo -->
+            <div class="skill-interactive-widget">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.375rem;">
+                <span class="text-muted">DOM REACTIVE STATE:</span>
+                <span id="store-status" class="text-accent" style="font-weight: 600;">STATE: IDLE</span>
+              </div>
+              <div class="widget-counter-row">
+                <span>Value: <strong id="counter-val" class="text-accent">0</strong></span>
+                <div style="display: flex; gap: 0.25rem;">
+                  <button id="btn-state-dec" class="btn-counter" aria-label="Decrement counter">-</button>
+                  <button id="btn-state-inc" class="btn-counter" aria-label="Increment counter">+</button>
+                  <button id="btn-state-reset" class="btn-counter" style="color: var(--status-error);" aria-label="Reset counter">↺</button>
+                </div>
               </div>
             </div>
           </div>
 
-          <!-- Card 2: Web Architecture (HTML5/CSS3/ES6+ Vanilla JS) -->
-          <div class="bento-card skill-bento-card" data-category="web">
-            <div class="bento-inner">
-              <div class="bento-card-top flex-between mb-3">
-                <div class="flex items-center gap-3">
-                  <div class="skill-icon-badge text-emerald">
-                    <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path>
-                    </svg>
-                  </div>
-                  <div>
-                    <span class="skill-tier font-mono text-emerald text-xs">FRONTEND SYSTEMS</span>
-                    <h3 class="skill-name text-lg font-bold text-white">Web Architecture</h3>
-                  </div>
+          <!-- Skill Card 3: Unix & Systems Automation -->
+          <div class="skill-card reveal-on-scroll delay-2">
+            <div>
+              <div class="skill-header">
+                <div class="skill-icon" aria-hidden="true">
+                  <svg style="width: 22px; height: 22px;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="skill-name">Unix &amp; Automation</h3>
+                  <span class="text-muted" style="font-size: 0.75rem; font-family: var(--font-mono);">Shell &bull; Tooling</span>
                 </div>
               </div>
 
-              <p class="skill-description text-secondary text-sm mb-4">
-                Vanilla HTML5, modern CSS3 (Custom properties, Bento Grid, Flexbox), and JavaScript ES6+. Zero framework bloat for 100/100 Lighthouse performance.
+              <p class="skill-summary">
+                Comfortable in Unix environments (zsh/bash), writing automation scripts, maintaining Git version control hygiene, and leveraging POSIX core utilities.
               </p>
 
-              <div class="skill-tags mb-4">
-                <span class="tag">HTML5 Semantic</span>
-                <span class="tag">Modern CSS3</span>
-                <span class="tag">JavaScript ES6+</span>
-                <span class="tag">Canvas API</span>
-                <span class="tag">Reactive State</span>
-              </div>
-
-              <!-- Live Interactive DOM State Widget -->
-              <div class="interactive-state-widget p-3 rounded font-mono text-xs">
-                <div class="flex-between mb-2">
-                  <span class="text-muted">DOM REACTIVE STORE:</span>
-                  <span id="store-status" class="text-emerald font-bold">STATE: IDLE</span>
-                </div>
-                <div class="state-counter-box flex-between bg-dark p-2 rounded mb-2">
-                  <span>Packet Counter: <strong id="counter-val" class="text-cyan">0</strong></span>
-                  <div class="flex gap-1">
-                    <button id="btn-state-dec" class="btn-micro" aria-label="Decrement state counter">-</button>
-                    <button id="btn-state-inc" class="btn-micro" aria-label="Increment state counter">+</button>
-                    <button id="btn-state-reset" class="btn-micro text-danger" aria-label="Reset state counter">↺</button>
-                  </div>
-                </div>
-                <span class="text-xs text-muted block">Direct DOM observer demo without Virtual DOM overhead.</span>
+              <div class="skill-pill-list">
+                <span class="skill-pill">Unix / Linux</span>
+                <span class="skill-pill">zsh &amp; Bash</span>
+                <span class="skill-pill">Git &amp; GitHub</span>
+                <span class="skill-pill">POSIX Utilities</span>
+                <span class="skill-pill">Vim / Neovim</span>
               </div>
             </div>
-          </div>
 
-          <!-- Card 3: Unix & CLI Automation -->
-          <div class="bento-card skill-bento-card" data-category="systems">
-            <div class="bento-inner">
-              <div class="bento-card-top flex-between mb-3">
-                <div class="flex items-center gap-3">
-                  <div class="skill-icon-badge text-indigo">
-                    <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
-                    </svg>
-                  </div>
-                  <div>
-                    <span class="skill-tier font-mono text-indigo text-xs">SHELL &bull; DEVOPS</span>
-                    <h3 class="skill-name text-lg font-bold text-white">Unix &amp; CLI Automation</h3>
-                  </div>
-                </div>
+            <!-- Simulated Shell Script Box -->
+            <div class="code-snippet-box">
+              <div class="code-snippet-header">
+                <span>automation_task.sh</span>
+                <span class="text-muted">POSIX</span>
               </div>
-
-              <p class="skill-description text-secondary text-sm mb-4">
-                Proficient in Unix shells (zsh/Bash), automated cron scheduling, Git version control, Homebrew environment setup, and POSIX pipeline productivity hacks.
-              </p>
-
-              <div class="skill-tags mb-4">
-                <span class="tag">zsh / Bash</span>
-                <span class="tag">Git &amp; GitHub</span>
-                <span class="tag">Homebrew</span>
-                <span class="tag">Unix Coreutils</span>
-                <span class="tag">Vim / Neovim</span>
-              </div>
-
-              <!-- Simulated Bash Script Card -->
-              <div class="bash-demo-box font-mono text-xs p-3 rounded">
-                <div class="flex-between text-muted mb-1">
-                  <span>deploy_pipeline.sh</span>
-                  <span class="text-indigo">POSIX</span>
-                </div>
-                <div class="text-cyan">$ set -euo pipefail &amp;&amp; test_runner</div>
-                <div class="text-emerald mt-1">[✓] Inodes scanned &bull; Cache pruned &bull; Clean exit</div>
-              </div>
+              <pre class="code-snippet-pre"><code><span class="text-accent">$</span> set -euo pipefail &amp;&amp; run_task
+<span style="color: var(--status-success);">[✓] Cache cleared &bull; Git sync clean</span></code></pre>
             </div>
           </div>
 
@@ -595,149 +539,280 @@ results = [evaluate_implication(p, q) <span class="text-indigo">for</span> p <sp
       </div>
     </section>
 
-    <!-- Section 3: Featured Projects Bento Grid -->
-    <section id="projects" class="section-padding" aria-label="Featured Projects Bento Showcase">
+    <!-- ========================================================
+         PROJECTS SECTION: Featured Work
+         ======================================================== -->
+    <section id="projects" class="section-padding bg-secondary" aria-label="Featured Projects">
       <div class="container">
         
-        <div class="section-header">
-          <div class="section-tag font-mono">&gt; 03. FEATURED BENTO REPOSITORIES</div>
-          <h2 class="section-title">Engineered Technical Projects</h2>
+        <div class="section-header reveal-on-scroll">
+          <h2 class="section-title">Featured Projects</h2>
           <p class="section-desc">
-            Bento feature cards with working GitHub links, in-terminal triggers, and collapsible code specifications.
+            A selection of software tools, command-line utilities, and web implementations.
           </p>
         </div>
 
-        <!-- Project Category Filters -->
-        <div class="project-filters mb-6" role="group" aria-label="Filter projects by category">
-          <button class="filter-btn active" data-filter="all" aria-pressed="true">All Projects</button>
+        <!-- Filter Buttons -->
+        <div class="project-filters reveal-on-scroll" role="group" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
           <button class="filter-btn" data-filter="cli" aria-pressed="false">CLI &amp; Automation</button>
           <button class="filter-btn" data-filter="web" aria-pressed="false">Web Systems</button>
           <button class="filter-btn" data-filter="algorithms" aria-pressed="false">Algorithms</button>
         </div>
 
-        <!-- Bento Projects Grid -->
-        <div class="bento-projects-grid" id="projects-container">
+        <!-- Projects Grid -->
+        <div class="projects-grid" id="projects-container">
           
-          <!-- Bento Project 1: Terminal Math Solver -->
-          <article class="bento-card project-card bento-span-2" data-category="cli algorithms">
-            <div class="bento-inner">
-              <div class="project-badge-row flex-between mb-3">
-                <span class="project-category font-mono text-cyan text-xs">CLI UTILITY &bull; ALGORITHMS</span>
-                <span class="badge-status font-mono text-xs text-emerald">&bull; PROTOTYPE ACTIVE</span>
+          <!-- Project 1: minigit (Featured Span 2) -->
+          <article class="project-card featured reveal-on-scroll" data-category="cli algorithms">
+            <div>
+              <div class="project-top">
+                <span class="project-category">Python &bull; Git Architecture</span>
+                <span class="project-status">Open Source</span>
               </div>
 
-              <h3 class="project-name text-xl font-bold text-white mb-2">Terminal Math Solver</h3>
+              <h3 class="project-name">minigit</h3>
               
-              <p class="project-summary text-secondary text-sm mb-4">
-                A Python command-line utility designed to evaluate discrete mathematics logic, generate Boolean proposition truth tables over \(2^n\) states, evaluate equivalence relations, and analyze algorithm time-complexity directly in terminal stdout.
+              <p class="project-desc">
+                A small Git implementation rebuilt from scratch in Python with zero external dependencies. Implements SHA-1 content addressing, the core Git object store (blobs, trees, commits), branches, and the staging area—writing real Git objects readable by native Git.
               </p>
 
-              <div class="project-tech-stack mb-4">
-                <span class="tech-pill">Python 3</span>
-                <span class="tech-pill">Discrete Math</span>
-                <span class="tech-pill">AST Parsing</span>
-                <span class="tech-pill">Bitwise Ops</span>
+              <div class="project-tags">
+                <span class="project-tag">Python 3</span>
+                <span class="project-tag">Git Internals</span>
+                <span class="project-tag">SHA-1 Hashing</span>
+                <span class="project-tag">Object Store</span>
+                <span class="project-tag">CLI</span>
               </div>
+            </div>
 
-              <div class="project-actions flex-between flex-wrap gap-3">
-                <div class="flex gap-2">
-                  <button class="btn btn-sm btn-outline run-in-term-btn" data-run="projects 1" title="Inspect in Shell IDE">
-                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
-                    <span>Run in Shell</span>
+            <div>
+              <div class="project-footer">
+                <div class="project-links">
+                  <button class="btn btn-sm btn-secondary run-in-term-btn" data-run="projects 1" title="Inspect in Shell">
+                    <svg class="btn-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                    </svg>
+                    <span>Inspect Shell</span>
                   </button>
-                  <a href="https://github.com/ashishparihar2006" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost">
-                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-                    <span>Developer Repo</span>
+                  <a href="https://github.com/ashishparihar2006/minigit" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+                    <svg class="btn-icon" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                    </svg>
+                    <span>GitHub Repo</span>
                   </a>
                 </div>
-                <!-- Interactive Collapsible Code Preview Drawer -->
-                <button class="btn-toggle-drawer font-mono text-xs" data-target="drawer-math" aria-expanded="false">
-                  <span>[ &lt; &gt; View Spec Code ]</span>
+                <button class="btn-toggle-spec btn-toggle-drawer" data-target="drawer-minigit" aria-expanded="false">
+                  <span>[ View Code Spec ]</span>
                 </button>
               </div>
 
-              <!-- Collapsible Code Drawer -->
-              <div id="drawer-math" class="code-drawer hidden mt-4 pt-3 border-t border-subtle">
-                <pre class="font-mono text-xs"><code class="text-secondary"><span class="text-cyan">$</span> python3 math_solver.py --eval "(P ^ Q) -&gt; (P v R)" --truth-table
-<span class="text-emerald">[OK] Verified: 3-Variable Truth Table compiled</span>
-| P | Q | R | RESULT |
-| T | T | T |  <span class="text-emerald">TRUE</span>  |
-| F | F | F |  <span class="text-emerald">TRUE</span>  |
-&gt;&gt; Expression Classification: TAUTOLOGY (Validated)</code></pre>
+              <!-- Collapsible Spec Drawer -->
+              <div id="drawer-minigit" class="project-spec-drawer hidden">
+                <pre class="font-mono text-xs"><code><span class="text-accent">$</span> minigit init &amp;&amp; echo "hello" &gt; hello.txt
+<span class="text-accent">$</span> minigit add hello.txt &amp;&amp; minigit commit -m "First commit"
+[main (root-commit) 3f6a1c2] First commit
+<span class="text-accent">$</span> GIT_DIR=.minigit git log --oneline
+3f6a1c2 First commit  # Verified compatible with real Git</code></pre>
               </div>
             </div>
           </article>
 
-          <!-- Bento Project 2: Automated System Manager -->
-          <article class="bento-card project-card" data-category="cli">
-            <div class="bento-inner">
-              <div class="project-badge-row flex-between mb-3">
-                <span class="project-category font-mono text-indigo text-xs">UNIX DEVOPS</span>
-                <span class="badge-status font-mono text-xs text-emerald">&bull; UTILITY ACTIVE</span>
+          <!-- Project 2: VELOCITY-CARS -->
+          <article class="project-card reveal-on-scroll delay-1" data-category="web">
+            <div>
+              <div class="project-top">
+                <span class="project-category">Web Systems &bull; E-Commerce</span>
+                <span class="project-status">Live Demo</span>
               </div>
 
-              <h3 class="project-name text-lg font-bold text-white mb-2">Automated System Manager</h3>
+              <h3 class="project-name">Velocity Motors</h3>
               
-              <p class="project-summary text-secondary text-sm mb-4">
-                Unix shell and Python scripting automation suite. Cleans orphaned development caches, categorizes downloads via MIME rules, and generates telemetry summaries.
+              <p class="project-desc">
+                Automotive digital showroom and storefront featuring interactive vehicle model showcases, vehicle configuration engine, cart management, and booking flows.
               </p>
 
-              <div class="project-tech-stack mb-4">
-                <span class="tech-pill">Unix / zsh</span>
-                <span class="tech-pill">Cron Engine</span>
-                <span class="tech-pill">POSIX</span>
+              <div class="project-tags">
+                <span class="project-tag">HTML5</span>
+                <span class="project-tag">CSS3</span>
+                <span class="project-tag">JavaScript</span>
+                <span class="project-tag">Vercel</span>
+              </div>
+            </div>
+
+            <div>
+              <div class="project-footer">
+                <div class="project-links">
+                  <a href="https://velocity-cars-psi.vercel.app" target="_blank" rel="noopener noreferrer" class="project-link-btn" title="Open Live Demo">
+                    <svg class="btn-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path>
+                    </svg>
+                    <span>Live Demo</span>
+                  </a>
+                  <a href="https://github.com/ashishparihar2006/VELOCITY-CARS" target="_blank" rel="noopener noreferrer" class="project-link-btn" title="View Source">
+                    <svg class="btn-icon" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                    </svg>
+                    <span>Repo</span>
+                  </a>
+                </div>
+                <button class="btn-toggle-spec btn-toggle-drawer" data-target="drawer-velocity" aria-expanded="false">
+                  <span>[ Spec ]</span>
+                </button>
               </div>
 
-              <div class="project-actions flex-between flex-wrap gap-2">
-                <button class="btn btn-sm btn-outline run-in-term-btn" data-run="projects 2" title="Inspect in Shell IDE">
-                  <span>Inspect Shell</span>
-                </button>
-                <button class="btn-toggle-drawer font-mono text-xs" data-target="drawer-sys" aria-expanded="false">
-                  <span>[ Code ]</span>
-                </button>
-              </div>
-
-              <div id="drawer-sys" class="code-drawer hidden mt-3 pt-2 border-t border-subtle">
-                <pre class="font-mono text-xs text-secondary"><code><span class="text-cyan">$</span> ./sysman.sh --cron-check --trim
-[+] Categorized 142 items by MIME
-[+] Cache reclaimed: 4.8 GB &bull; PASS</code></pre>
+              <div id="drawer-velocity" class="project-spec-drawer hidden">
+                <pre class="font-mono text-xs"><code><span class="text-accent">&gt;</span> Deployment: velocity-cars-psi.vercel.app
+[OK] Multi-page catalog &amp; vehicle configuration
+[OK] Responsive cart storage &amp; test drive bookings</code></pre>
               </div>
             </div>
           </article>
 
-          <!-- Bento Project 3: Responsive Task Hub -->
-          <article class="bento-card project-card" data-category="web">
-            <div class="bento-inner">
-              <div class="project-badge-row flex-between mb-3">
-                <span class="project-category font-mono text-emerald text-xs">WEB DASHBOARD</span>
-                <span class="badge-status font-mono text-xs text-emerald">&bull; PROTOTYPE ACTIVE</span>
+          <!-- Project 3: css-examples (Coursework Assignment) -->
+          <article class="project-card reveal-on-scroll delay-2" data-category="web">
+            <div>
+              <div class="project-top">
+                <span class="project-category">Web Systems &bull; Coursework</span>
+                <span class="project-status">Assignment Fork</span>
               </div>
 
-              <h3 class="project-name text-lg font-bold text-white mb-2">Responsive Task Hub</h3>
+              <h3 class="project-name">CSS Examples (MDN)</h3>
               
-              <p class="project-summary text-secondary text-sm mb-4">
-                Ultra-fast task matrix dashboard with custom event-driven reactive state, offline Web Storage API persistence, and zero npm runtime dependencies.
+              <p class="project-desc">
+                Forked and completed as part of an academic coursework assignment, exploring modern CSS specifications, responsive layout patterns, Grid, Flexbox, and browser rendering implementations based on MDN documentation.
               </p>
 
-              <div class="project-tech-stack mb-4">
-                <span class="tech-pill">Vanilla JS ES6+</span>
-                <span class="tech-pill">HTML5</span>
-                <span class="tech-pill">LocalStorage</span>
+              <div class="project-tags">
+                <span class="project-tag">CSS3</span>
+                <span class="project-tag">MDN Web Docs</span>
+                <span class="project-tag">Responsive Layouts</span>
+                <span class="project-tag">Coursework</span>
+              </div>
+            </div>
+
+            <div>
+              <div class="project-footer">
+                <div class="project-links">
+                  <button class="btn btn-sm btn-secondary run-in-term-btn" data-run="projects 5" title="Inspect in Shell">
+                    <span>Inspect Shell</span>
+                  </button>
+                  <a href="https://github.com/ashishparihar2006/css-examples" target="_blank" rel="noopener noreferrer" class="project-link-btn" title="View Forked Repository">
+                    <svg class="btn-icon" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                    </svg>
+                    <span>Repo</span>
+                  </a>
+                </div>
+                <button class="btn-toggle-spec btn-toggle-drawer" data-target="drawer-cssexamples" aria-expanded="false">
+                  <span>[ Spec ]</span>
+                </button>
               </div>
 
-              <div class="project-actions flex-between flex-wrap gap-2">
-                <button class="btn btn-sm btn-outline run-in-term-btn" data-run="projects 3" title="Inspect in Shell IDE">
-                  <span>Inspect Shell</span>
-                </button>
-                <button class="btn-toggle-drawer font-mono text-xs" data-target="drawer-task" aria-expanded="false">
-                  <span>[ Code ]</span>
+              <div id="drawer-cssexamples" class="project-spec-drawer hidden">
+                <pre class="font-mono text-xs"><code><span class="text-accent">$</span> git clone https://github.com/ashishparihar2006/css-examples.git
+# Academic coursework: MDN CSS layout implementation
+[✓] Modern CSS Grid &amp; Flexbox test suites verified</code></pre>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: System-logs -->
+          <article class="project-card reveal-on-scroll" data-category="cli">
+            <div>
+              <div class="project-top">
+                <span class="project-category">Unix &bull; Automation</span>
+                <span class="project-status">Repository</span>
+              </div>
+
+              <h3 class="project-name">System Logs &amp; Automation</h3>
+              
+              <p class="project-desc">
+                Unix workstation telemetry and logging workflows designed for system health monitoring, process telemetry, and maintenance task automation.
+              </p>
+
+              <div class="project-tags">
+                <span class="project-tag">Unix / Linux</span>
+                <span class="project-tag">Shell Scripting</span>
+                <span class="project-tag">POSIX</span>
+                <span class="project-tag">Telemetry</span>
+              </div>
+            </div>
+
+            <div>
+              <div class="project-footer">
+                <div class="project-links">
+                  <button class="btn btn-sm btn-secondary run-in-term-btn" data-run="projects 3" title="Inspect in Shell">
+                    <span>Inspect Shell</span>
+                  </button>
+                  <a href="https://github.com/ashishparihar2006/System-logs" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+                    <svg class="btn-icon" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                    </svg>
+                    <span>Repo</span>
+                  </a>
+                </div>
+                <button class="btn-toggle-spec btn-toggle-drawer" data-target="drawer-syslogs" aria-expanded="false">
+                  <span>[ Spec ]</span>
                 </button>
               </div>
 
-              <div id="drawer-task" class="code-drawer hidden mt-3 pt-2 border-t border-subtle">
-                <pre class="font-mono text-xs text-secondary"><code><span class="text-cyan">&gt;</span> TaskHub.init({ storage: 'local' })
-[OK] 100/100 Lighthouse Performance
-[OK] FCP: 85ms &bull; CLS: 0.00</code></pre>
+              <div id="drawer-syslogs" class="project-spec-drawer hidden">
+                <pre class="font-mono text-xs"><code><span class="text-accent">$</span> ./syslogs --monitor --prune-cache
+[+] Workstation inodes and telemetry verified
+[+] Output logged: clean exit</code></pre>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5: Developer Portfolio Engine -->
+          <article class="project-card reveal-on-scroll delay-1" data-category="web">
+            <div>
+              <div class="project-top">
+                <span class="project-category">Web Systems &bull; Vanilla Architecture</span>
+                <span class="project-status">Production</span>
+              </div>
+
+              <h3 class="project-name">Developer Portfolio Engine</h3>
+              
+              <p class="project-desc">
+                High-performance personal developer portfolio built with semantic HTML5, modern CSS3 custom properties, and vanilla JavaScript ES6+. Features an embedded interactive shell, dual live UTC/IST clocks, and synchronized motion with zero runtime dependencies.
+              </p>
+
+              <div class="project-tags">
+                <span class="project-tag">Vanilla JavaScript</span>
+                <span class="project-tag">Semantic HTML5</span>
+                <span class="project-tag">Modern CSS3</span>
+                <span class="project-tag">Shell IDE</span>
+                <span class="project-tag">WCAG AAA</span>
+              </div>
+            </div>
+
+            <div>
+              <div class="project-footer">
+                <div class="project-links">
+                  <a href="https://my-profile-ehdf.vercel.app" target="_blank" rel="noopener noreferrer" class="project-link-btn" title="Open Live Deployment">
+                    <svg class="btn-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path>
+                    </svg>
+                    <span>Live Demo</span>
+                  </a>
+                  <a href="https://github.com/ashishparihar2006/my-profile" target="_blank" rel="noopener noreferrer" class="project-link-btn" title="View Source">
+                    <svg class="btn-icon" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                    </svg>
+                    <span>Repo</span>
+                  </a>
+                </div>
+                <button class="btn-toggle-spec btn-toggle-drawer" data-target="drawer-portfolio" aria-expanded="false">
+                  <span>[ Spec ]</span>
+                </button>
+              </div>
+
+              <div id="drawer-portfolio" class="project-spec-drawer hidden">
+                <pre class="font-mono text-xs"><code><span class="text-accent">&gt;</span> Deployment: my-profile-ehdf.vercel.app
+[OK] 100/100 Lighthouse Performance &bull; Accessibility
+[OK] Zero runtime dependencies &bull; Smooth synchronized motion</code></pre>
               </div>
             </div>
           </article>
@@ -748,77 +823,69 @@ results = [evaluate_implication(p, q) <span class="text-indigo">for</span> p <sp
     </section>
 
     <!-- ========================================================
-         PHASE 4 — ATHLETIC DISTINCTION (FENCING CARD)
+         ATHLETICS SECTION: Competitive Fencing
          ======================================================== -->
-    <section id="athletics" class="section-padding bg-surface-alt" aria-label="Athletic Distinctions in Competitive Fencing">
+    <section id="athletics" class="section-padding" aria-label="Athletic Accomplishments">
       <div class="container">
         
-        <div class="section-header">
-          <div class="section-tag font-mono">&gt; 04. ATHLETIC SPEC &amp; DISTINCTION</div>
-          <h2 class="section-title">Competitive Fencing Dashboard</h2>
+        <div class="section-header reveal-on-scroll">
+          <h2 class="section-title">Athletic Accomplishments</h2>
           <p class="section-desc">
-            National athletic honors and the high-performance mental stamina powering my engineering discipline.
+            National fencing honors and the competitive mindset informing my engineering discipline.
           </p>
         </div>
 
-        <!-- High-Performance Athlete Spec Dashboard Bento Card -->
-        <div class="bento-card fencing-spec-card">
-          <div class="bento-inner">
-            <div class="fencing-card-grid">
-              
-              <!-- Left Column: Big Medals & Podium Details -->
-              <div class="fencing-podium-col">
-                <div class="fencing-header mb-4">
-                  <span class="font-mono text-xs text-cyan">&gt; MARTIAL_DISCIPLINE</span>
-                  <h3 class="text-2xl font-bold text-white mt-1">2-Time National Medalist</h3>
-                  <p class="text-sm text-secondary mt-1">
-                    Awarded national podium positions in fencing competitions, testing tactical anticipation and split-second offensive ripostes against premier competitors.
-                  </p>
+        <div class="athletics-card reveal-on-scroll">
+          <div class="athletics-grid">
+            
+            <!-- Left Column: Accomplishments & Narrative -->
+            <div>
+              <h3 class="athletics-title">2-Time National Medalist &bull; Competitive Fencing</h3>
+              <p class="athletics-summary">
+                Competing at the national level has shaped how I approach complex problem solving. On the fencing strip, you calculate distance, react in milliseconds, and adapt strategy dynamically. That exact mental rigor translates directly into engineering resilient software.
+              </p>
+
+              <div class="medals-list">
+                <div class="medal-box">
+                  <div class="medal-tier">National Championship</div>
+                  <h4>2x National Medalist</h4>
+                  <div class="medal-event">National Fencing Championships</div>
                 </div>
 
-                <div class="podium-badges-row flex gap-3 flex-wrap">
-                  <div class="podium-badge medal-gold p-3 rounded">
-                    <span class="badge-label font-mono text-xs text-cyan">NATIONAL CIRCUIT</span>
-                    <h4 class="font-bold text-white text-base">2x National Medalist</h4>
-                    <span class="text-xs text-secondary">National Fencing Championships</span>
-                  </div>
-                  <div class="podium-badge medal-bronze p-3 rounded">
-                    <span class="badge-label font-mono text-xs text-indigo">STATE GAMES</span>
-                    <h4 class="font-bold text-white text-base">Khelo MP Bronze</h4>
-                    <span class="text-xs text-secondary">Priority Sudden-Death Rounds</span>
-                  </div>
+                <div class="medal-box">
+                  <div class="medal-tier">State Games</div>
+                  <h4>Khelo MP Bronze</h4>
+                  <div class="medal-event">Priority Sudden-Death Rounds</div>
                 </div>
               </div>
-
-              <!-- Right Column: Athlete Spec Dashboard Metrics -->
-              <div class="fencing-metrics-col">
-                <span class="font-mono text-xs text-emerald mb-2 block">&gt; PERFORMANCE_TELEMETRY</span>
-                
-                <div class="metrics-spec-stack">
-                  <div class="spec-metric-row flex-between p-2 rounded">
-                    <span class="text-xs font-mono text-muted">TACTICAL REFLEX SPEED</span>
-                    <span class="text-sm font-mono text-cyan font-bold">&lt; 180 ms</span>
-                  </div>
-                  <div class="spec-metric-row flex-between p-2 rounded">
-                    <span class="text-xs font-mono text-muted">PRIMARY WEAPONS</span>
-                    <span class="text-sm font-mono text-white font-bold">Epee / Foil Focus</span>
-                  </div>
-                  <div class="spec-metric-row flex-between p-2 rounded">
-                    <span class="text-xs font-mono text-muted">COMPETITIVE CIRCUIT</span>
-                    <span class="text-sm font-mono text-emerald font-bold">National &bull; State Rank</span>
-                  </div>
-                  <div class="spec-metric-row flex-between p-2 rounded">
-                    <span class="text-xs font-mono text-muted">STRATEGIC CORRELATION</span>
-                    <span class="text-sm font-mono text-indigo font-bold">Tactical Error Anticipation</span>
-                  </div>
-                </div>
-
-                <p class="text-xs text-secondary leading-relaxed mt-4 p-3 rounded bg-dark font-mono">
-                  "On the fencing strip, you learn to read an opponent 3 touches ahead. In software architecture, that exact anticipation eliminates concurrency race conditions and logic bugs before production."
-                </p>
-              </div>
-
             </div>
+
+            <!-- Right Column: Performance Telemetry -->
+            <div>
+              <div class="telemetry-stack">
+                <div class="telemetry-row">
+                  <span class="telemetry-label">REACTION CADENCE</span>
+                  <span class="telemetry-value accent">&lt; 180 ms</span>
+                </div>
+                <div class="telemetry-row">
+                  <span class="telemetry-label">PRIMARY WEAPONS</span>
+                  <span class="telemetry-value">Épée / Foil Focus</span>
+                </div>
+                <div class="telemetry-row">
+                  <span class="telemetry-label">COMPETITIVE CIRCUIT</span>
+                  <span class="telemetry-value accent">National &bull; State Rank</span>
+                </div>
+                <div class="telemetry-row">
+                  <span class="telemetry-label">ENGINEERING CORRELATION</span>
+                  <span class="telemetry-value">Tactical Anticipation &bull; Edge-Case Handling</span>
+                </div>
+              </div>
+
+              <div class="athletics-quote">
+                "On the fencing strip, speed without precision is meaningless. Anticipating an opponent's move mirrors anticipating concurrency edge cases in software architecture."
+              </div>
+            </div>
+
           </div>
         </div>
 
@@ -826,178 +893,144 @@ results = [evaluate_implication(p, q) <span class="text-indigo">for</span> p <sp
     </section>
 
     <!-- ========================================================
-         PHASE 5 — LIVE STATUS BAR & SERVERLESS CONTACT FORM
+         CONTACT SECTION: Direct Coordinates & Message Form
          ======================================================== -->
-    <section id="contact" class="section-padding" aria-label="Transmission & Contact Form">
+    <section id="contact" class="section-padding bg-secondary" aria-label="Contact">
       <div class="container">
         
-        <div class="section-header">
-          <div class="section-tag font-mono">&gt; 05. INITIATE TRANSMISSION</div>
-          <h2 class="section-title">Let’s Build Something Exceptional</h2>
+        <div class="section-header reveal-on-scroll">
+          <h2 class="section-title">Get in Touch</h2>
           <p class="section-desc">
-            Open for summer internships, open-source collaborations, and engineering discussions.
+            Open for summer internships, open-source projects, and engineering discussions.
           </p>
         </div>
 
-        <div class="contact-bento-grid">
+        <div class="contact-grid">
           
-          <!-- Direct Channels & One-Click Copy Card -->
-          <div class="bento-card contact-meta-card">
-            <div class="bento-inner">
-              <h3 class="text-lg font-bold text-white mb-2">Direct Communication</h3>
-              <p class="text-sm text-secondary mb-6 leading-relaxed">
-                Feel free to copy direct contact coordinates or connect across professional platforms.
+          <!-- Direct Channels Card -->
+          <div class="contact-info-card reveal-on-scroll">
+            <div>
+              <h3 class="card-title">Direct Communication</h3>
+              <p class="text-secondary" style="font-size: 0.875rem;">
+                Reach out via email or connect through professional networks.
               </p>
 
-              <div class="contact-coords-list mb-6">
-                <div class="coord-item mb-4">
-                  <span class="font-mono text-xs text-muted block mb-1">PRIMARY EMAIL</span>
-                  <div class="flex items-center gap-2">
-                    <a href="mailto:ashishparihar138@gmail.com" class="text-cyan font-mono text-sm hover:underline">
+              <div class="contact-channel-list">
+                <div class="contact-channel-item">
+                  <span class="channel-label">Email Address</span>
+                  <div class="channel-value-wrap">
+                    <a href="mailto:ashishparihar138@gmail.com" class="channel-value link font-mono">
                       ashishparihar138@gmail.com
                     </a>
-                    <button id="copy-email-btn" class="btn-copy-mini" title="Copy email address" aria-label="Copy email address to clipboard">
-                      <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
-                      <span id="copy-email-text" class="text-xs">Copy</span>
+                    <button id="copy-email-btn" class="btn-copy-email" title="Copy email address" aria-label="Copy email address to clipboard">
+                      <svg style="width: 13px; height: 13px;" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path>
+                      </svg>
+                      <span id="copy-email-text">Copy</span>
                     </button>
                   </div>
                 </div>
 
-                <div class="coord-item mb-4">
-                  <span class="font-mono text-xs text-muted block mb-1">CAMPUS &amp; LOCATION</span>
-                  <span class="font-mono text-sm text-white">Newton School of Tech &bull; Pune / India [IST]</span>
+                <div class="contact-channel-item">
+                  <span class="channel-label">Location</span>
+                  <span class="channel-value font-mono">Pune, India &bull; IST (UTC +5:30)</span>
                 </div>
 
-                <div class="coord-item">
-                  <span class="font-mono text-xs text-muted block mb-1">AVAILABILITY STATUS</span>
-                  <span class="font-mono text-sm text-emerald flex items-center gap-1.5">
-                    <span class="bullet-dot bg-emerald" aria-hidden="true"></span> Summer Internships &amp; Open Source
-                  </span>
+                <div class="contact-channel-item">
+                  <span class="channel-label">Academic Institution</span>
+                  <span class="channel-value font-mono">Newton School of Technology / ADYPU</span>
                 </div>
               </div>
+            </div>
 
-              <!-- Social Pills -->
-              <div class="social-pills-stack flex flex-col gap-2">
-                <a href="https://github.com/ashishparihar2006" target="_blank" rel="noopener noreferrer" class="social-pill group" aria-label="Ashish Parihar on GitHub (opens in new tab)">
-                  <svg class="pill-icon" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-                  <span class="pill-text font-mono">github.com/ashishparihar2006</span>
-                  <svg class="pill-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
-                </a>
-
-                <a href="https://linkedin.com/in/ashishparihar" target="_blank" rel="noopener noreferrer" class="social-pill group" aria-label="Ashish Parihar on LinkedIn (opens in new tab)">
-                  <svg class="pill-icon" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
-                  <span class="pill-text font-mono">linkedin.com/in/ashishparihar</span>
-                  <svg class="pill-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
-                </a>
-              </div>
-
+            <div class="social-links-list">
+              <a href="https://github.com/ashishparihar2006" target="_blank" rel="noopener noreferrer" class="social-link-item" aria-label="GitHub Profile (opens in new tab)">
+                <span class="font-mono">github.com/ashishparihar2006</span>
+                <svg style="width: 14px; height: 14px;" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                </svg>
+              </a>
+              <a href="https://linkedin.com/in/ashishparihar" target="_blank" rel="noopener noreferrer" class="social-link-item" aria-label="LinkedIn Profile (opens in new tab)">
+                <span class="font-mono">linkedin.com/in/ashishparihar</span>
+                <svg style="width: 14px; height: 14px;" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                </svg>
+              </a>
             </div>
           </div>
 
-          <!-- PolyThink Serverless Web3Forms Contact Card -->
-          <div class="bento-card form-bento-card">
-            <div class="bento-inner">
-              <div class="form-header flex-between mb-4">
-                <div>
-                  <span class="font-mono text-cyan text-xs">&gt; SERVERLESS_TRANSMISSION</span>
-                  <h3 class="text-xl font-bold text-white mt-1">Send A Direct Message</h3>
-                </div>
-                <span class="badge-status font-mono text-xs text-emerald border border-emerald-500/30 px-2 py-0.5 rounded">
-                  WEB3FORMS
-                </span>
+          <!-- Contact Form Card -->
+          <div class="contact-form-card reveal-on-scroll delay-1">
+            <h3 class="card-title">Send a Message</h3>
+            
+            <form id="contact-form" novalidate>
+              <input type="hidden" name="access_key" id="web3forms-access-key" value="YOUR_ACCESS_KEY_HERE">
+
+              <div class="form-group">
+                <label for="contact-name" class="form-label">
+                  <span>Name</span>
+                  <span class="text-muted">*</span>
+                </label>
+                <input type="text" id="contact-name" name="name" class="form-input" placeholder="Ada Lovelace" required autocomplete="name" aria-describedby="name-error">
+                <span id="name-error" class="field-error-msg hidden" role="alert"></span>
               </div>
 
-              <!-- Contact Form -->
-              <form id="contact-form" class="space-y-4" novalidate>
-                <input type="hidden" name="access_key" id="web3forms-access-key" value="YOUR_ACCESS_KEY_HERE">
-                <input type="hidden" name="subject" value="New Portfolio Message from Ashish Parihar's Website">
-                <input type="hidden" name="from_name" value="Portfolio Contact Form">
-                <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+              <div class="form-group">
+                <label for="contact-email" class="form-label">
+                  <span>Email</span>
+                  <span class="text-muted">*</span>
+                </label>
+                <input type="email" id="contact-email" name="email" class="form-input" placeholder="ada@example.com" required autocomplete="email" aria-describedby="email-error">
+                <span id="email-error" class="field-error-msg hidden" role="alert"></span>
+              </div>
 
-                <div class="form-group">
-                  <label for="contact-name" class="form-label font-mono text-xs">
-                    NAME <span class="text-cyan">*</span>
-                  </label>
-                  <div class="input-wrapper">
-                    <input type="text" id="contact-name" name="name" class="form-input" placeholder="e.g. Ada Lovelace" required autocomplete="name" aria-describedby="name-error">
-                  </div>
-                  <span id="name-error" class="field-error-msg hidden font-mono text-xs text-danger" role="alert"></span>
-                </div>
+              <div class="form-group">
+                <label for="contact-message" class="form-label">
+                  <span>Message</span>
+                  <span id="char-counter" class="text-muted">0 / 1000</span>
+                </label>
+                <textarea id="contact-message" name="message" rows="4" class="form-textarea" placeholder="Project inquiry, internship opportunity, or question..." required maxlength="1000" aria-describedby="message-error"></textarea>
+                <span id="message-error" class="field-error-msg hidden" role="alert"></span>
+              </div>
 
-                <div class="form-group">
-                  <label for="contact-email" class="form-label font-mono text-xs">
-                    EMAIL ADDRESS <span class="text-cyan">*</span>
-                  </label>
-                  <div class="input-wrapper">
-                    <input type="email" id="contact-email" name="email" class="form-input" placeholder="e.g. ada@example.com" required autocomplete="email" aria-describedby="email-error">
-                  </div>
-                  <span id="email-error" class="field-error-msg hidden font-mono text-xs text-danger" role="alert"></span>
-                </div>
+              <div id="form-feedback" class="form-feedback hidden" role="status" aria-live="polite"></div>
 
-                <div class="form-group">
-                  <div class="flex-between">
-                    <label for="contact-message" class="form-label font-mono text-xs">
-                      PROJECT INQUIRY / MESSAGE <span class="text-cyan">*</span>
-                    </label>
-                    <span id="char-counter" class="text-xs font-mono text-muted">0 / 1000</span>
-                  </div>
-                  <div class="input-wrapper">
-                    <textarea id="contact-message" name="message" rows="5" class="form-input form-textarea" placeholder="Detail your project, internship proposition, or inquiry..." required maxlength="1000" aria-describedby="message-error"></textarea>
-                  </div>
-                  <span id="message-error" class="field-error-msg hidden font-mono text-xs text-danger" role="alert"></span>
-                </div>
-
-                <!-- Form Feedback Status Banner -->
-                <div id="form-feedback" class="form-feedback hidden font-mono text-xs p-3 rounded" role="status" aria-live="polite"></div>
-
-                <!-- Submit Button -->
-                <button type="submit" id="form-submit-btn" class="btn btn-primary btn-glow w-full justify-center">
-                  <span id="submit-btn-text">Transmit Transmission</span>
-                  <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path>
-                  </svg>
-                </button>
-
-                <p class="text-xs text-muted font-mono mt-2 text-center">
-                  Serverless transmission powered by Web3Forms. No spam or tracker scripts.
-                </p>
-              </form>
-
-            </div>
+              <button type="submit" id="form-submit-btn" class="btn btn-primary" style="width: 100%; margin-top: 0.5rem;">
+                <span id="submit-btn-text">Send Message</span>
+              </button>
+            </form>
           </div>
 
         </div>
 
       </div>
     </section>
+
   </main>
 
-  <!-- Footer -->
-  <footer class="site-footer border-t border-subtle">
+  <!-- Site Footer -->
+  <footer class="site-footer">
     <div class="container footer-content">
-      <div class="footer-left">
-        <a href="#hero" class="nav-brand group" aria-label="Back to top of portfolio">
-          <span class="brand-terminal-badge" aria-hidden="true">&gt;_</span>
-          <span class="brand-text">
-            <span class="brand-name">ASHISH<span class="text-cyan">.PARIHAR</span></span>
-          </span>
+      <div class="footer-brand">
+        <a href="#hero" class="nav-brand" style="margin-bottom: 0.25rem;">
+          <span class="brand-badge" aria-hidden="true">&gt;_</span>
+          <span class="brand-name">Ashish Parihar</span>
         </a>
-        <p class="text-xs text-muted mt-2 font-mono">
-          PolyThink-Style High-Performance Bento Architecture &bull; Newton School of Tech / ADYPU
+        <p class="footer-meta font-mono">
+          Newton School of Technology / ADYPU &bull; B.Tech Computer Science '28
         </p>
       </div>
 
-      <div class="footer-center text-xs font-mono text-muted text-center">
-        <div>STATUS: <span class="text-emerald font-bold">&bull; ALL SYSTEMS OPERATIONAL</span></div>
-        <div class="mt-1">&copy; <span id="current-year">2026</span> Ashish Parihar. All Rights Reserved.</div>
+      <div class="footer-meta font-mono" style="text-align: center;">
+        &copy; <span id="current-year">2026</span> Ashish Parihar. All Rights Reserved.
       </div>
 
-      <div class="footer-right">
-        <button id="back-to-top-btn" class="btn-back-to-top" title="Back to top of page" aria-label="Scroll back to top">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+      <div>
+        <button id="back-to-top-btn" class="btn-back-to-top" title="Scroll back to top" aria-label="Scroll back to top">
+          <svg style="width: 14px; height: 14px;" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
           </svg>
-          <span class="text-xs font-mono">TOP</span>
+          <span>Top</span>
         </button>
       </div>
     </div>
