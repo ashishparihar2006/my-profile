@@ -355,33 +355,39 @@
             </div>
           </article>
 
-          <!-- Side Highlights Stack -->
-          <div class="about-side-stack">
-            <div class="feature-mini-card reveal-on-scroll delay-1">
-              <div class="feature-icon-wrapper" aria-hidden="true">
-                <svg style="width: 20px; height: 20px;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
-                </svg>
-              </div>
-              <h4 class="feature-title">Systems &amp; Automation</h4>
-              <p class="feature-desc">
-                Committed to command-line efficiency, composable pipelines, automated shell workflows, and clean version control.
-              </p>
-            </div>
-
-            <div class="feature-mini-card reveal-on-scroll delay-2">
-              <div class="feature-icon-wrapper" aria-hidden="true">
-                <svg style="width: 20px; height: 20px;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
-                </svg>
-              </div>
-              <h4 class="feature-title">Competitive Discipline</h4>
-              <p class="feature-desc">
-                High-level athletics built the stamina, focus, and analytical composure needed for long, demanding problem-solving sessions.
-              </p>
-            </div>
+          <!-- Interactive 3D Lanyard -->
+          <div class="lanyard-stage reveal-on-scroll delay-1">
+            <div id="about-lanyard" class="lanyard"></div>
+            <span class="lanyard-hint" aria-hidden="true">Drag or click card</span>
           </div>
 
+        </div>
+
+        <!-- Side Highlights Row -->
+        <div class="about-side-stack">
+          <div class="feature-mini-card reveal-on-scroll delay-1">
+            <div class="feature-icon-wrapper" aria-hidden="true">
+              <svg style="width: 20px; height: 20px;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+              </svg>
+            </div>
+            <h4 class="feature-title">Systems &amp; Automation</h4>
+            <p class="feature-desc">
+              Committed to command-line efficiency, composable pipelines, automated shell workflows, and clean version control.
+            </p>
+          </div>
+
+          <div class="feature-mini-card reveal-on-scroll delay-2">
+            <div class="feature-icon-wrapper" aria-hidden="true">
+              <svg style="width: 20px; height: 20px;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+              </svg>
+            </div>
+            <h4 class="feature-title">Competitive Discipline</h4>
+            <p class="feature-desc">
+              High-level athletics built the stamina, focus, and analytical composure needed for long, demanding problem-solving sessions.
+            </p>
+          </div>
         </div>
 
       </div>
@@ -1038,5 +1044,38 @@
 
   <!-- Scripts -->
   <script src="./script.js"></script>
+  <script type="module">
+    import { mountLanyard } from './js/lanyard.js';
+
+    const lanyardEl = document.getElementById('about-lanyard');
+    if (lanyardEl) {
+      const backSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="640" height="900" viewBox="0 0 640 900">
+        <rect width="640" height="900" fill="#121615"/>
+        <rect x="32" y="32" width="576" height="836" rx="24" fill="none" stroke="#27312D" stroke-width="2"/>
+        <text x="64" y="190" font-family="monospace" font-size="22" fill="#8FFFD2" letter-spacing="3">ID // 2024-2028</text>
+        <text x="64" y="290" font-family="sans-serif" font-size="54" font-weight="700" fill="#F2F5F3">ASHISH</text>
+        <text x="64" y="355" font-family="sans-serif" font-size="54" font-weight="700" fill="#8FFFD2">PARIHAR</text>
+        <line x1="64" y1="415" x2="576" y2="415" stroke="#27312D" stroke-width="2"/>
+        <text x="64" y="485" font-family="monospace" font-size="22" fill="#A0AAA5">B.TECH COMPUTER SCIENCE</text>
+        <text x="64" y="525" font-family="monospace" font-size="20" fill="#96A29D">NEWTON SCHOOL OF TECH / ADYPU</text>
+        <text x="64" y="615" font-family="monospace" font-size="22" fill="#8FFFD2">2X NATIONAL MEDALIST</text>
+        <text x="64" y="655" font-family="monospace" font-size="20" fill="#96A29D">COMPETITIVE FENCING</text>
+        <text x="64" y="810" font-family="monospace" font-size="18" fill="#96A29D">github.com/ashishparihar2006</text>
+      </svg>`;
+
+      mountLanyard(lanyardEl, {
+        frontImage: './assets/ashish-photo.png',
+        backImage: `data:image/svg+xml;charset=utf-8,${encodeURIComponent(backSvg)}`,
+        imageFit: 'cover',
+        cardColor: '#171C1A',
+        strapColor: '#121615',
+        metal: 'graphite',
+        finish: 'glossy',
+        cornerRadius: 0.25,
+        size: 0.65,
+        strapLength: 0.42
+      });
+    }
+  </script>
 </body>
 </html>
